@@ -13,6 +13,7 @@ export const site = {
   GitHub: "https://github.com/alperenkko",
   instagram: "https://www.instagram.com/alperenkirtay377/",
   location: "Zonguldak, Türkiye",
+  coordinates: "41.0082° N, 28.9784° E",
   availability: "Open to small projects and commissions. Reach out via email or Instagram.",
   nav: [
     { label: "Writing", href: "/writing" },
